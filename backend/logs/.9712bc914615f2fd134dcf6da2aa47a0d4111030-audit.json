@@ -1,0 +1,20 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "C:\\Users\\deeksha v\\OneDrive\\Desktop\\did-project\\backend\\logs\\.9712bc914615f2fd134dcf6da2aa47a0d4111030-audit.json",
+    "files": [
+        {
+            "date": 1777194723176,
+            "name": "C:\\Users\\deeksha v\\OneDrive\\Desktop\\did-project\\backend\\logs\\combined-2026-04-26.log",
+            "hash": "b43276b23aed2fff6698026feb0c707c1c17710693d0342cf1b97cd96e078b78"
+        },
+        {
+            "date": 1777306267207,
+            "name": "C:\\Users\\deeksha v\\OneDrive\\Desktop\\did-project\\backend\\logs\\combined-2026-04-27.log",
+            "hash": "34cdc0ddb8e8eefcc0b85e7dce48c2d4bc673a1043d9cafdf6398a2b4129b821"
+        }
+    ],
+    "hashType": "sha256"
+}
